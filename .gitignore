@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.nbc
+*.nbi
+.env
+*.pkl
+*.pt
+*.safetensors
+*.gguf
+*.log
